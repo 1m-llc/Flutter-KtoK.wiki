@@ -1,10 +1,10 @@
-Flutter-KtoKでは、Flutterに関する技術や情報を整理していきます。
+## Flutter-KtoKでは、Flutterに関する技術や情報を整理していきます。
 
 Flutter技術者のShinが中・上級者向け情報を発信し、PC初心者のMAIが何もわからないところからFlutterを勉強していく過程を公開していきます。
 
 皆様からの応援コメントや情報提供は大きな力になりますのでよろしくお願いいたします。
 
-■KtoK（Kenon to Kilia）
+## KtoK（Kenon to Kilia）
 
 「kenon（keinon） なにもない ケノン」 to 「Kilia（1000） - キラ」
 
