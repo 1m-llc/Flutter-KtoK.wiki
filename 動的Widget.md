@@ -4,7 +4,7 @@
 
 # 構成
 
-<img src="https://user-images.githubusercontent.com/60842594/89092430-bfb0d080-d3ec-11ea-87a8-6eade7bdcc31.png" width="30%">
+<img src="https://user-images.githubusercontent.com/60842594/89102587-d7687300-d445-11ea-93ac-639cebe9b303.png" width="30%">
 
 # ソースコード
 
