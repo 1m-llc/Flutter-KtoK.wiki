@@ -7,7 +7,7 @@
 class StatelessApp extends StatelessWidget<br>
 　@override<br>
 　Widget build(BuildContext context) {<br>
-　　return YYYApp(title: 〇〇, home: 〇〇);<br>
+　　return StatelessApp(title: 〇〇, home: 〇〇);<br>
 　}<br>
 }<br>
 
@@ -15,10 +15,15 @@ class StatelessApp extends StatelessWidget<br>
 
 return new StatelessApp(<br>
 　title: 'Flutter-KtoK',<br>
-　home: Text('Hello Flutter!', style: TextStyle(fontSize:16.0),),<br>
+　home: Scaffold(appBar:〇〇, body:〇〇),<br>
 );<br>
 
 ### 画面土台：Scaffold(appBar:〇〇, body:〇〇)
+
+Scaffold(<br>
+　appBar: AppBar(title: Text('Flutter-KtoK'),),<br>
+　body: Text('Welcome Flutter-KtoK', style: TextStyle(fontSize:32.0),),<br>
+),<br>
 
 StateXXXWidget<br>
 　∟StatelessApp<br>
