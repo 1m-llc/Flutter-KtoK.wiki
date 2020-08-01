@@ -1,6 +1,6 @@
 # 完成形
 
-<img src="https://user-images.githubusercontent.com/60842594/89101727-818fcd00-d43d-11ea-850f-c373b1ae47bb.png" width="30%">
+<img src="https://user-images.githubusercontent.com/60842594/89101926-80f83600-d43f-11ea-9193-809ca94ed521.png" width="30%">
 
 # 構成
 
@@ -45,11 +45,24 @@ class StatefulPage extends StatefulWidget {
 
 // _StatefulPageStateクラス
 class _StatefulPageState extends State<StatefulPage> {
+  // 現在時刻を保存する変数
+  String _now;
+
+  // FloatingActionButtonが押された時に呼び出されて最新の時間が表示される
+  void _setNow() {
+    setState(() {
+      _now = DateTime.now().toString();
+    });
+  }
+
+  // Widgetのビルド
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: Text('Flutter-KtoK'),),
-      body: Text(widget.now, style: TextStyle(fontSize: 32.0),),
+      body: Text(_now, style: TextStyle(fontSize: 32.0),),
+      // _setNowで_setNow()メソッドを呼び出す
+      floatingActionButton: FloatingActionButton(onPressed: _setNow, child: Icon(Icons.refresh),),
     );
   }
 }
