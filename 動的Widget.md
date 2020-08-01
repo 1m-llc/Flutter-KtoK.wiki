@@ -13,21 +13,43 @@ main.dart
 ```
 import 'package:flutter/material.dart';
 
-// StatelessAppを実行
-void main() => runApp(StatelessApp());
+// StatefulAppを実行
+void main() => runApp(StatefulApp());
 
 // StatelessAppクラス
-class StatelessApp extends StatelessWidget {
+class StatefulApp extends StatelessWidget {
+
+  // 現在時刻を初期設定する
+  final now = DateTime.now().toString();
 
   // Widgetをビルドする
   @override
   Widget build(BuildContext context) {
     return MaterialApp( // マテリアルアプリ
       title: 'Flutter-KtoK', // タイトル
-      home: Scaffold( // 画面土台
-        appBar: AppBar(title: Text('Flutter-KtoK'),), // アプリバー
-        body: Text('Hello Flutter-KtoK', style: TextStyle(fontSize: 32.0),), // メイン部分
-      ),
+      home: StatefulPage(now: this.now), // StatefulPageクラス
+    );
+  }
+}
+
+// StatefulPageクラス
+class StatefulPage extends StatefulWidget {
+  // 現在時刻
+  final String now;
+
+  StatefulPage({this.now}): super();
+
+  @override
+  _StatefulPageState createState() => new _StatefulPageState();
+}
+
+// _StatefulPageStateクラス
+class _StatefulPageState extends State<StatefulPage> {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text('Flutter-KtoK'),),
+      body: Text(widget.now, style: TextStyle(fontSize: 32.0),),
     );
   }
 }
