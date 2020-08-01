@@ -20,7 +20,7 @@ void main() => runApp(StatefulApp());
 class StatefulApp extends StatelessWidget {
 
   // 現在時刻を初期設定する
-  final now = DateTime.now().toString();
+  final String now = DateTime.now().toString();
 
   // Widgetをビルドする
   @override
