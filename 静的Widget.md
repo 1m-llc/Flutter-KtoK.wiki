@@ -13,7 +13,7 @@ class StatelessApp extends StatelessWidget<br>
 
 ### ウィジェット設定：StatelessApp(title:〇〇, home:〇〇)
 
-return new YYYApp(<br>
+return new StatelessApp(<br>
 　title: 'Flutter-KtoK',<br>
 　home: Text('Hello Flutter!', style: TextStyle(fontSize:16.0),),<br>
 );<br>
@@ -21,7 +21,7 @@ return new YYYApp(<br>
 ### 画面土台：Scaffold(appBar:〇〇, body:〇〇)
 
 StateXXXWidget<br>
-　∟YYYApp<br>
+　∟StatelessApp<br>
 　　∟Scaffold<br>
 　　　∟appBar<br>
 　　　∟body<br>
