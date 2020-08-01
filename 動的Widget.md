@@ -46,7 +46,7 @@ class StatefulPage extends StatefulWidget {
 // _StatefulPageStateクラス
 class _StatefulPageState extends State<StatefulPage> {
   // 現在時刻を保存する変数
-  String _now;
+  String _now = DateTime.now().toString();
 
   // FloatingActionButtonが押された時に呼び出されて最新の時間が表示される
   void _setNow() {
