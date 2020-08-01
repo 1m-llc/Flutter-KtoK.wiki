@@ -1,6 +1,6 @@
 # 完成形
 
-<img src="https://user-images.githubusercontent.com/60842594/89092357-07832800-d3ec-11ea-9107-ec12fd1cf0bb.png" width="30%">
+<img src="https://user-images.githubusercontent.com/60842594/89101727-818fcd00-d43d-11ea-850f-c373b1ae47bb.png" width="30%">
 
 # 構成
 
