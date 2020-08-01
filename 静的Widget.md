@@ -8,7 +8,7 @@
 
 # ソースコード
 
-`
+```
 import 'package:flutter/material.dart';
 
 // StatelessAppを実行
@@ -29,4 +29,4 @@ class StatelessApp extends StatelessWidget {
     );
   }
 }
-`
+```
