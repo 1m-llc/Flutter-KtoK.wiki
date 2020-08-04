@@ -9,5 +9,5 @@ VSCodeにてDartprojectの作成<br>
 8/4<br>
 課題①1〜10までの足した数を出す<br>
 課題②1〜10までのかけた数を出す<br>
-課題③https://qiita.com/teradonburi/items/913fb8c311b9f2bdb1dd のコードを全部試す
+課題③https://qiita.com/teradonburi/items/913fb8c311b9f2bdb1dd のプログラムを全部試す
 
