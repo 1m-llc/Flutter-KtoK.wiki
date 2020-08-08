@@ -29,6 +29,8 @@ Icon(
 ),
 ```
 
-- タブレット対応
-  - TODO
+- タブレット（レスポンシブ）対応
+  - LayoutBuilderクラスを使用する
+    - maxWidthが幅のブレークポイントより大きい場合は、左側にリストがある行を持つScaffoldオブジェクトを返すことができます。またユーザーが電話を回転させたりすると、ビルド機能が実行されます。MediaQuery.of（）メソッドを使用することで、現在のアプリのサイズ、向きなどがわかります。
+  - https://flutter.dev/docs/development/ui/layout/responsive
 
