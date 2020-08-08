@@ -10,6 +10,7 @@
 - Flutter Gallery
   - MATERIAL、CUPERTINO、スタイルなどのデモとコードを確認できます。
   - https://gallery.flutter.dev/
+  - <img src="https://user-images.githubusercontent.com/60842594/89713389-6b9c8200-d9d2-11ea-8d60-965774dc4a7e.png" width="80%">
 
 - cupertino_icons
   - Material Design準拠のMaterial Iconの場合であれば、公式のIcon一覧から気に入ったアイコンの名前を使えば良いので楽ですが、十分とは言えない。
