@@ -15,11 +15,10 @@
 - cupertino_icons
   - Material Design準拠のMaterial Iconの場合であれば、公式のIcon一覧から気に入ったアイコンの名前を使えば良いので楽ですが、十分とは言えない。
     - https://pub.dev/packages/cupertino_icons
+  - <img src="https://user-images.githubusercontent.com/60842594/89713463-c33aed80-d9d2-11ea-8500-66da975c6483.png" width="80%">
     - アップデート手順は以下に記載
     - https://github.com/flutter/flutter/wiki/Updating-Material-Design-Fonts
-  - CupertinoIconsを使用したい場合
     - IconDataクラスを使って呼び出すと便利
-    - https://pub.dev/packages/cupertino_icons
 ```
 Icon(
   IconData(
