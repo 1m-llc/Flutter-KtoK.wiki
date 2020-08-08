@@ -1,7 +1,7 @@
 - Flutter Studio
   - FlutterのUIをドラッグ&ドロップでデザインして、ソースコードも見ることができます。
   - https://flutterstudio.app/
-<img src="https://user-images.githubusercontent.com/60842594/89713325-faf56580-d9d1-11ea-8de3-4acf247b59af.png" width="50%">
+  - <img src="https://user-images.githubusercontent.com/60842594/89713325-faf56580-d9d1-11ea-8de3-4acf247b59af.png" width="50%">
 
 - Widget catalog
   - Flutterでは、UIを全部Widgetで表現します。公式でたくさんのWidgetがサポートされています。
