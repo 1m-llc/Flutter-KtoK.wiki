@@ -1,1 +1,0 @@
-Flutter/Dart開発の中級編です。
