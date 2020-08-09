@@ -2,7 +2,7 @@
 
 1. Codelabsで学ぶ
   - Flutter初心者向けの教育コンテンツです。
-  - https://codelabs.developers.google.com/
+  - https://flutter.dev/docs/codelabs
 
 2. 他の言語の開発者向けのコンテンツです。
   - Flutter for iOS developers
