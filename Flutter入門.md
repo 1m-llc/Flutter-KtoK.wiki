@@ -1,10 +1,22 @@
 ## Flutter公式で学ぶ
 
-1. Flutter開発トップ
+1. Codelabsで学ぶ
+  - https://codelabs.developers.google.com/
+  - Flutter初心者向けの教育コンテンツです。
+
+2. 他の言語の開発者向けのコンテンツです。
+  - Flutter for iOS developers
+    - https://flutter.dev/docs/get-started/flutter-for/ios-devs
+  - Flutter for Android developers
+    - https://flutter.dev/docs/get-started/flutter-for/android-devs
+  - Flutter for web developers
+    - https://flutter.dev/docs/get-started/flutter-for/web-devs
+
+3. Flutter開発トップ
   - https://flutter.dev/docs/development
   - Flutter開発における様々な情報がまとまっています。
 
-2. ウィジェットの紹介（初級）
+4. ウィジェットの紹介
   - https://flutter.dev/docs/development/ui/widgets-intro
   - 以下を学べます
     - Hello World
@@ -14,7 +26,7 @@
     - 入力によって変化するウィジェット
     - ウィジェットのライフサイクル
 
-3. ウィジェットカタログ（中級）
+5. ウィジェットカタログ
   - https://flutter.dev/docs/development/ui/widgets-intro
   - 以下が紹介されています。
     - アニメーション
@@ -34,7 +46,7 @@
         - https://api.flutter.dev/flutter/material/Scaffold-class.html
       - Text
 
-4.ビルドとリリース
+6.ビルドとリリース
 - iOSアプリのビルドとリリース
   - https://flutter.dev/docs/deployment/ios
 - Androidアプリのビルドとリリース
