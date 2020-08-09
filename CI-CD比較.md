@@ -1,4 +1,8 @@
-### ツール比較
+## 考察
+
+Googleと提携しており、Flutter開発に特化しているCodemagicが良いと思われる。
+
+## 比較表
 
 ||Circle CI|codemagic|bitrise|
 |--|--|--|--|
