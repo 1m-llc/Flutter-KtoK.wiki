@@ -11,6 +11,10 @@ VSCodeにてDartprojectの作成<br>
 課題②1〜10までのかけた数を出す<br>
 課題③https://qiita.com/teradonburi/items/913fb8c311b9f2bdb1dd のプログラムを全部試す<br>
 
+8/10<br>
+課題の前にこちらを行う<br>
+https://dart.dev/samples<br>
+
 https://agency-star.co.jp/column/dart/<br>
 クラスベースのオブジェクト指向<br>
 クラスベースのオブジェクト指向では、データ構造(フィールド)と手続き(メソッド)を持つクラスを定義し、変数やメソッド引数・戻り値の型として使用することができます。これは、抽象データ型を実現したものとなります。<br>
