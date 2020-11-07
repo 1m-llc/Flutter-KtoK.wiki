@@ -43,35 +43,5 @@
 
 * [[アーキテクチャ]]
   * [[クリーンアーキテクチャ]]
-  * [[レイヤードアーキテクチャ]]
-  * [[オニオンアーキテクチャ]]
-* [[プロジェクト管理]]
-  * [[開発サイクル]]
-  * [[開発手法モデル]]
-* [[運用・保守]]
-  * [[スマホアプリ]]
-  * [[ウェブシステム]]
-
----
-
-## Googleサービス
-
-* [[GCP]]
-  * [[Firestore]]
-  * [[AppEngine]]
-  * [[Monitoring]]
-  * [[Storage]]
-  * [[BigData]]
-  * [[SQL]]
-* [[Google提供サービス]]
-  * [[G Suite]]
-  * [[Google Apps]]
-  * [[WebDesigner]]
-  * [[Speech-to-Text]]
-  * [[Cloud AI]]
-    * [[TensorFlow]]
-    * [[Cloud ML Engine]]
-    * [[ML APIs]]
-    * [[AutoML]]
 
 ---
