@@ -24,8 +24,27 @@ String version = packageInfo.version;
 String buildNumber = packageInfo.buildNumber;
 ```
 
-
 バージョン番号は`.`区切りの3つの番号で表記します。左から順に[メジャー].[マイナス].[パッチ]`+`[ビルド番号]
+<br>
+プレフィックスには、-dev.数値, -alpha.数値, -beta.数値, -rc.数値が指定可能です。
+
+
+# SDKバージョン指定
+
+* dart-sdkのバージョンを指定する
+
+```.yaml
+environment:
+  sdk: ">=2.7.0 <3.0.0"
+```
+
+* flutterのバージョンを指定する
+
+```.yaml
+environment:
+  flutter: ^0.1.2
+```
+
 
 # dependencies vs dev_dependencies
 
