@@ -1,3 +1,9 @@
+# version + ビルド番号
+
+* version+1
+
+バージョン番号は`.`区切りの3つの番号で表記します。左から順に[メジャー].[マイナス].[パッチ]`+`[ビルド番号]
+
 # dependencies vs dev_dependencies
 
 * dependencies
